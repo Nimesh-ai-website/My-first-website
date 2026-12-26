@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#078cf5">
+  <meta name="description" content="Flipkart — an unofficial local shopping demo.">
+  <title>Flipkart — Online Shopping Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar winter-sky">
+    <div class="brand-switcher" aria-label="Shopping services">
+      <button class="brand-tab active" data-page="home"><span class="brand-mark">F</span> Flipkart</button>
+      <button class="brand-tab" data-page="offers"><span data-icon="tag" aria-hidden="true"></span> Value 365</button>
+      <button class="brand-tab" data-page="travel"><span data-icon="plane" aria-hidden="true"></span> Travel</button>
+    </div>
+    <div class="delivery-row">
+      <button class="delivery-address" data-action="delivery-location" aria-label="Delivery location">
+        <span data-icon="pin" aria-hidden="true"></span><span>Deliver to <strong id="delivery-location-text">Bhoji, Badrao, Jiyanpur, Azamgarh</strong></span><span data-icon="chevron" aria-hidden="true"></span>
+      </button>
+      <button class="quick-action" data-page="wishlist" aria-label="Wishlist"><span data-icon="heart" aria-hidden="true"></span><span id="wish-count">0</span></button>
+      <button class="quick-action" data-page="cart" aria-label="Shopping cart"><span data-icon="cart" aria-hidden="true"></span><span id="cart-count">0</span></button>
+      <button class="desktop-account" id="account-action" data-action="account">Sign in</button>
+    </div>
+    <div class="search-row">
+      <form class="search" id="search-form" role="search">
+        <button id="search-submit" type="button" aria-label="Search"><span data-icon="search" aria-hidden="true"></span></button>
+        <input id="search-input" type="search" placeholder="Search for products, brands and more" autocomplete="off">
+        <button type="button" class="voice-search" aria-label="Voice search" aria-pressed="false"><span data-icon="microphone" aria-hidden="true"></span></button>
+      </form>
+      <button class="scan-button" data-page="categories" aria-label="Browse categories"><span data-icon="grid" aria-hidden="true"></span></button>
+    </div>
+    <nav class="category-nav" id="category-nav" aria-label="Shop categories"></nav>
+  </header>
+  <main id="app" tabindex="-1"><div class="loading">Loading your store…</div></main>
+  <footer class="footer">
+    <div><strong>Flipkart</strong><p>Unofficial local shopping demo for learning and evaluation.</p></div>
+    <div class="footer-links">
+      <button data-page="help">Help centre</button>
+      <button data-page="about">About</button>
+      <button data-page="offers">Offers</button>
+      <button data-page="seller">Become a seller</button>
+    </div>
+    <small>Demo checkout only — no real payment is collected.</small>
+  </footer>
+  <nav class="mobile-nav" aria-label="Main navigation">
+    <button data-page="home"><span data-icon="home" aria-hidden="true"></span>Home</button>
+    <button data-page="play"><span data-icon="play" aria-hidden="true"></span>Play</button>
+    <button data-page="categories"><span data-icon="grid" aria-hidden="true"></span>Categories</button>
+    <button data-action="account"><span data-icon="user" aria-hidden="true"></span>Account</button>
+    <button data-page="cart"><span data-icon="cart" aria-hidden="true"></span>Cart</button>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+</body>
+</html>
